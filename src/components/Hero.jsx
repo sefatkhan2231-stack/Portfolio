@@ -133,7 +133,7 @@ export default function Hero() {
             </a>
 
             <a
-              href="/assets/Sefat_Khan_resume.pdf"
+              href="/assets/sefat_khan_resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="group relative flex items-center gap-2 rounded-full border border-slate-700 px-6 py-3 sm:px-8 sm:py-4 text-sm sm:text-base font-bold text-white overflow-hidden transition-all hover:border-blue-500"
